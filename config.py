@@ -3,8 +3,8 @@ from pathlib import Path
 # These are the basic configrations which will be used when extracting from datasets and also analysis for our transformer
 def get_config():
     return {
-        "batch_size": 16,
-        "num_epochs": 20,
+        "batch_size": 6,
+        "num_epochs": 30,
         "lr": 10**-4,
         "seq_len": 350,
         "d_model": 512,
@@ -13,7 +13,7 @@ def get_config():
         "lang_tgt": "it",
         "model_folder": "weights",
         "model_basename": "tmodel_",
-        "preload": "latest",
+        "preload": None, # Can put "latest"
         "tokenizer_file": "tokenizer_{0}.json",
         "experiment_name": "runs/tmodel",
     }

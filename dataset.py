@@ -1,5 +1,7 @@
-# This script is esigned to preprocess and format bilingual (source-target language) data for use in a transformer-based translation model.
+# This script is designed to preprocess and format bilingual (source-target language) data for use in a transformer-based translation model.
 # Its primary role is to prepare input sequences and masks in a way that is compatible with the model’s requirements for both the encoder and decoder inputs.
+# Dataset: https://huggingface.co/datasets/Helsinki-NLP/opus_books
+
 import torch
 from torch.utils.data import Dataset
 
